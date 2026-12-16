@@ -2,7 +2,10 @@
 
 Assistant conversationnel développé en Python avec Streamlit. Il utilise un modèle
 de langage (LLM) exécuté **localement** grâce à Ollama, sans API externe payante.
-Projet réalisé par [Ton nom] dans le cadre du mini-projet Python LLM et Ollama.
+Projet réalisé par El Hadji Cheikh Oumar Faye dans le cadre du mini-projet Python LLM et Ollama.
+
+**Nom :** El Hadji Cheikh Oumar Faye  
+**Pseudo GitHub :** `elhadjicheikhouomarfaye-ctrl`
 
 ## Fonctionnalités
 
@@ -31,8 +34,11 @@ Projet réalisé par [Ton nom] dans le cadre du mini-projet Python LLM et Ollama
 | Capacités | génération de texte, appel d'outils |
 | Licence | Llama 3.2 Community License |
 
-**Pourquoi ce choix ?** [Explique avec tes mots : léger, tourne sur une machine
-modeste sans carte graphique dédiée, bon support du français pour sa taille...]
+**Pourquoi ce choix ?** Llama 3.2 3B offre un bon équilibre entre performances
+et consommation de ressources : il reste utilisable sur une machine modeste,
+généralement sans carte graphique dédiée, tout en offrant un bon niveau de
+compréhension du français pour sa taille. Son exécution locale permet aussi
+de tester une application conversationnelle sans dépendre d'une API externe.
 
 **Limites observées lors de mes tests :**
 - Les exemples de code sont corrects, mais les résultats annotés en commentaire
@@ -50,7 +56,7 @@ modeste sans carte graphique dédiée, bon support du français pour sa taille..
 ## Installation
 
 ```bash
-git clone https://github.com/[ton-pseudo]/mini-projet-llm-ollama.git
+git clone https://github.com/elhadjicheikhouomarfaye-ctrl/mini-projet-llm-ollama.git
 cd mini-projet-llm-ollama
 python -m venv .venv
 .venv\Scripts\activate        # Windows
@@ -91,4 +97,7 @@ de Streamlit entre deux interactions.
 
 ## Améliorations possibles
 
-[Streaming des réponses, réglage de la température, export des conversations...]
+- Ajouter le streaming pour afficher progressivement les réponses du modèle.
+- Ajouter un réglage de la température dans l'interface Streamlit.
+- Permettre l'export de l'historique des conversations.
+- Sauvegarder les conversations entre les sessions de l'application.
